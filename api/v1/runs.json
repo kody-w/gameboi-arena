@@ -1,6 +1,6 @@
 {
  "schema": "gameboi-arena/1",
- "generated_at": "2026-11-03T17:36:36.839944+00:00",
+ "generated_at": "2026-12-05T19:22:12.269326+00:00",
  "runs": [
   {
    "run_id": "8371078dfceb",
@@ -69,10 +69,15 @@
      "at": "2026-10-02T11:07:35.",
      "decisions": 168659,
      "evidence": "state.badges grew to 3 in the evidence log"
+    },
+    "badge-4": {
+     "at": "2026-12-05T19:19:26.",
+     "decisions": 954654,
+     "evidence": "state.badges grew to 4 in the evidence log"
     }
    },
    "issue": 1,
-   "badges": 3,
+   "badges": 4,
    "hall_of_fame": false
   }
  ]
