@@ -1,6 +1,6 @@
 {
  "schema": "gameboi-arena/1",
- "generated_at": "2026-12-06T11:36:35.448607+00:00",
+ "generated_at": "2026-12-10T00:02:05.700018+00:00",
  "submissions": 2,
  "runs": 2,
  "rows": [
@@ -18,8 +18,8 @@
    "game": "yellow",
    "category": "assisted",
    "runs": 1,
-   "best_badges": 5,
-   "best_decisions_per_badge": 193162,
+   "best_badges": 6,
+   "best_decisions_per_badge": 169954,
    "hall_of_fame": 0
   }
  ]
